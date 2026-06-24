@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+
+# CDK
+cdk.out/
+infra/cdk.out/
+*.cdk.staging/
+
+# Node
+node_modules/
+
+# OS / editor
+.DS_Store
+# MS Office lock/temp files
+~$*
+
+# Local Claude settings (personal, not shared)
+.claude/settings.local.json
